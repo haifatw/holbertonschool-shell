@@ -4,3 +4,4 @@
 - 5-execute: adds execute permission to the owner of hello
 - 6-multiple_permissions: adds execute to owner and group, read to others on hello
 - 7-everybody: adds execute permission to everyone on hello
+- 8-James_Bond: gives all permissions on hello to other users only
